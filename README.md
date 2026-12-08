@@ -2,6 +2,10 @@
 
 # Laravel Rust Crisp
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-crisp?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-crisp/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-crisp/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-crisp/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-crisp?style=flat-square)](LICENSE.md)
+
 [Crisp live chat](https://crisp.chat) for [Laravel for Rust](https://laravel.com/rust), with its settings stored in the database: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-crisp](https://github.com/jeffersongoncalves/laravel-crisp). The settings live in the same `settings` rows (group `crisp`), through [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them.
